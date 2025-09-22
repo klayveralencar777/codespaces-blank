@@ -1,0 +1,15 @@
+{
+    "name": "Login page",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ritwickdey.liveserver",
+                "tht13.html-preview-vscode",
+                "sidthesloth.html5-boilerplate",
+                "formulahendry.auto-close-tag",
+                "formulahendry.auto-complete-tag"
+            ]
+        }
+    },
+    "forwardPorts": [5000]
+}
